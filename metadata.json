@@ -1,0 +1,6 @@
+{
+  "name": "Foundry Stipple Physics",
+  "description": "Falling physics simulation with a custom stippled/dithered aesthetic inspired by Foundry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
